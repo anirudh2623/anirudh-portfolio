@@ -1,0 +1,38 @@
+{
+  "projects": [
+    {
+      "date": "08/2025",
+      "title": "Personal Portfolio Website",
+      "description": "A responsive and modern personal portfolio website showcasing my skills, projects, and experience, built using React and SCSS.",
+      "url": "/",
+      "imgSrc": "https://media.istockphoto.com/id/1168022051/vector/user-login-or-authenticate-icon-human-person-symbol.jpg?s=612x612&w=0&k=20&c=HkbzTTdvjpVvVEt7j-511aRrE28fpIidrAS8er_vasM="
+    },
+    {
+      "date": "05/2025",
+      "title": "TODO APP with MERN STACK",
+      "description": "A simple and efficient ToDo application built with React for managing daily tasks. Features task creation, deletion, and completion tracking.",
+      "url": "https://todo-frontend-wine-five.vercel.app",
+      "imgSrc": "https://cdn.pixabay.com/photo/2017/07/04/08/15/rectangle-2470308_1280.jpg"
+    },
+    {
+      "date": "07/2024",
+      "title": "Heart Rate Tracker",
+      "description": "A Python project to monitor and visualize heart rate data using webcam, built with matplotlib and data processing techniques.",
+      "url": "https://github.com/mohdzeeshanali/Heart-Rate-Tracker",
+      "imgSrc": "https://media.istockphoto.com/id/1276832745/photo/the-businesswoman-works-with-infographic-on-a-black-monitor.jpg?s=612x612&w=0&k=20&c=UEoM7Lgi4IXcHiAZ2gjQm8U3vJMp061OSrsyRF2Dzcc="
+    },
+    {
+      "date": "09/2023",
+      "title": "Chikitsa Sahayak",
+      "description": "An AI-integrated healthcare assistant website providing quick medical guidance and support for users.",
+      "url": "https://chikitsa-sahaayak-frontend.vercel.app/",
+      "imgSrc": "https://media.istockphoto.com/id/1220059467/photo/healthcare-business-graph-data-and-growth-stethoscope-with-doctors-health-report-clipboard-on.jpg?s=612x612&w=0&k=20&c=ndvP7feRQqrdRiPUqKkfm2rWvS8eXBCgmb7mhncy52M="
+    },
+    {
+      "date": "04/2022",
+      "title": "IoT-based Door Locking System",
+      "description": "A smart IoT system that provides secure door locking and unlocking using sensor-based mechanisms.",
+      "imgSrc": "https://media.istockphoto.com/id/1097520460/photo/app-on-mobile-phone-controls-the-electronic-door-lock-in-a-smart-home.jpg?s=612x612&w=0&k=20&c=C6ee2gNIki1AmwKP18OYq4mcUdfisjIGkcXOmWMAlI8="
+    }
+  ]
+}

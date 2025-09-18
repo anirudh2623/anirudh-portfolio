@@ -1,0 +1,81 @@
+// 
+
+@use 'statics';
+
+#certifications {
+  width: 100%;
+  padding: statics.$p;
+  background-color: statics.$color4;
+  color: statics.$color5;
+
+  > h2 {
+    font: 700 2.5rem statics.$text2;
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+
+  > section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    width: 80%;
+    margin: auto;
+    padding: 4rem;
+    background-color: statics.$color1;
+
+    > article {
+      background-color: statics.$color3_light;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 2rem;
+      position: relative;
+      border-radius: 12px;
+      min-height: 22rem;
+      height: auto;
+      width: 100%;
+
+      img {
+        margin-bottom: 1rem;
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+
+      h4 {
+        margin: 1rem 0 0.5rem;
+        font-weight: 600;
+        font-size: 1.2rem;
+        text-align: center;
+      }
+
+      p {
+        letter-spacing: 1px;
+        font-size: 0.9rem;
+        line-height: 150%;
+        text-align: center;
+      }
+
+       .verifyBtn {
+        display: inline-block;
+        margin-top: 1rem;
+        padding: 0.5rem 1.2rem;
+        background-color: statics.$color2; // navy/green accent
+        color: statics.$color4; // white text
+        border-radius: 5px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        text-decoration: none;
+        transition: all 0.3s ease;
+
+        &:hover {
+          background-color: statics.$color3; // orange/light accent hover
+          color: statics.$color4;
+          transform: scale(1.05);
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,131 @@
+// @use 'statics';
+
+// #services{
+//     width: 100%;
+//     height: 100%;
+//     padding: statics.$p;
+//     background-color: statics.$color5;
+//     color: statics.$color4;
+//     overflow: hidden;
+
+
+//     >h2{
+//         font: 700 2.5rem statics.$text2;
+//         width: fit-content;
+//         border-bottom: 1px solid statics.$color4;
+//         padding: 0.5rem;
+//         margin: auto;
+//     }
+
+//     >section{
+//         display: grid;
+//         margin: 3rem;
+//         grid-template-columns: repeat(3, 1fr);
+//         height: 100%;
+//         gap: 3rem;
+
+//         >*{
+//             background-color: statics.$color4;
+//             width: 100%;
+//             height: 100%;
+//             color: statics.$color6;
+//             display: flex;
+//             flex-direction: column;
+//             align-items: center;
+//             justify-content: center;
+//             padding-top: 2rem;
+//             transition: all 0.3s ease-in;
+            
+            
+//             &:hover{
+//                 box-shadow: 0 0 5px 15px statics.$color1;
+//             }
+
+//             >svg{
+//                 color: statics.$color5;
+//                 font-size: 2rem;
+//             }
+
+//             >span{
+//                 font: 600 1rem statics.$text2;
+//                 letter-spacing: 3px;
+//                 margin: 2rem;
+//             }
+//         }
+
+//         .serviceBox1{
+//             grid-column: 1/2;
+//             grid-row: 1/3;
+//             background-color: statics.$color1;
+
+//             >h3{
+//                 font: 100 5rem statics.$text1;
+//             }
+
+//             >p{
+//                 font: 600 1.2rem statics.$text2;
+//                 letter-spacing: 3px;
+//             }
+//         }
+
+//         .serviceBox4{
+//             grid-column: 2/4;
+//         }
+//     }
+// }
+
+@use 'statics';
+
+#services {
+  width: 100%;
+  height: 100%;
+  padding: statics.$p;
+  background-color: statics.$color5;
+  color: statics.$color4;
+  overflow: hidden;
+
+  > h2 {
+    font: 700 2.5rem statics.$text2;
+    width: fit-content;
+    border-bottom: 1px solid statics.$color4;
+    padding: 0.5rem;
+    margin: auto;
+  }
+
+  > section {
+    display: grid;
+    margin: 3rem auto;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+
+    .serviceBox {
+      background-color: statics.$color4;
+      color: statics.$color6;
+      border-radius: 8px;
+      padding: 2rem;
+      text-align: center;
+      transition: all 0.3s ease-in-out;
+
+      &:hover {
+        box-shadow: 0 0 15px statics.$color1;
+        transform: translateY(-5px);
+      }
+
+      > svg {
+        color: statics.$color5;
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+      }
+
+      > h3 {
+        font: 600 1.2rem statics.$text2;
+        margin-bottom: 0.5rem;
+      }
+
+      > p {
+        font: 400 0.95rem statics.$text2;
+        line-height: 1.5;
+      }
+    }
+  }
+}
